@@ -1,0 +1,3 @@
+Revenue = SUM(Orders[Sales])
+Order Count = DISTINCTCOUNT(Orders[OrderID])
+Average Order Value = DIVIDE([Revenue], [Order Count])
